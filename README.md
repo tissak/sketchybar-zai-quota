@@ -16,6 +16,18 @@ Displays your 5-hour token usage percentage in the macOS status bar.
 
 See [plugins/zai-quota/README.md](plugins/zai-quota/README.md) for installation instructions.
 
+### [Z.ai MCP Usage](plugins/zai-mcp/)
+
+Displays your monthly MCP (Model Context Protocol) tool usage percentage.
+
+```
+[MCP] 1%   ← Green (<50% used)
+[MCP] 60%  ← Yellow (50-75% used)
+[MCP] 80%  ← Red (>75% used)
+```
+
+See [plugins/zai-mcp/README.md](plugins/zai-mcp/README.md) for installation instructions.
+
 ## Requirements
 
 - [SketchyBar](https://github.com/FelixKratz/SketchyBar)
