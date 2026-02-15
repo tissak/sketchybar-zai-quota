@@ -1,0 +1,11 @@
+# API keys and secrets
+.config/zai-quota/config
+*_secrets.sh
+.env
+
+# macOS
+.DS_Store
+
+# Editor
+*.swp
+*~
